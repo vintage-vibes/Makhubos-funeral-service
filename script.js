@@ -182,7 +182,7 @@
 
         prog.style.transform = "scaleX(" + clamp(y / (document.documentElement.scrollHeight - vh)) + ")";
 
-        header.classList.toggle("solid", y > vh * .2);
+        header.classList.toggle("solid",window.scrollY > 80);
 
         if (reduce) return;
 
@@ -315,7 +315,7 @@ if (hero) {
             scrollTrigger: {
                 trigger: hero,
                 start: "top top",
-                end: "+=110%",
+                end: "+=100%",
                 scrub: 1,
                 pin: true,
                 anticipatePin: 1,
@@ -464,5 +464,8 @@ if (hero) {
         );
 
     }
+    window.addEventListener("load", () => {
+    ScrollTrigger.refresh();
+});
 
 }

@@ -539,8 +539,8 @@ h2.t em {
 .hero-3d {
     position: relative;
     height: 100vh;
-      min-height: 100vh;
-    
+    height: 100svh;
+      min-height: 0;
     padding: 0;
     overflow: hidden;
     min-height: 680px;
@@ -806,8 +806,8 @@ h2.t em {
 
     .hero-3d {
         height: 100svh;
-        min-height: 620px;
-        max-height: 900px;
+        min-height: 0px;
+        max-height:none;
     }
 
     .hero-overlay {
