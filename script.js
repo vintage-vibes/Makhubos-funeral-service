@@ -437,18 +437,23 @@ if (hero) {
             { y: 0, opacity: 1, duration: 1, delay: .2 }
         );
 
-        gsap.fromTo(
-            ".hero-3d .hero-heading",
-            { y: 70, opacity: 0, rotationX: -10 },
-            {
-                y: 0,
-                opacity: 1,
-                rotationX: 0,
-                duration: 1.3,
-                delay: .35,
-                ease: "power3.out"
-            }
-        );
+      gsap.fromTo(
+    ".hero-3d .hero-heading",
+    {
+        y: 70,
+        opacity: 0,
+        rotationX: -10
+    },
+    {
+        y: 0,
+        opacity: 1,
+        rotationX: 0,
+        duration: 1.3,
+        delay: 0.35,
+        ease: "power3.out",
+        overwrite: "auto"
+    }
+);
 
         gsap.fromTo(
             ".hero-3d .hero-description, .hero-3d .hero-actions",
